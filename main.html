@@ -1,16 +1,104 @@
 <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Assignment #3</title>
+    <style>
+      body {
+        font-family: "Times New Roman", Times, serif;
+        margin: 10px 20px;
+      }
 
-<html>
+      h3 {
+        text-align: center;
+        margin: 0 0 6px 0;
+        font-size: 16px;
+      }
 
-<head>
-	<link rel="stylesheet" href="styles.css">
-</head>
+      table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 2px;
+        border: 1px solid #000;
+        margin-bottom: 45px;
+      }
 
-<body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+      th,
+      td {
+        border: 1px solid #000;
+        padding: 2px 4px;
+        height: 18px;
+      }
 
-</body>
+      .left {
+        text-align: left;
+      }
 
-</html>
+      .center {
+        text-align: center;
+      }
+
+      .right {
+        text-align: right;
+      }
+
+      .green-bar {
+        background-color: #2f7d0f;
+        height: 22px;
+      }
+
+      .blue-bar {
+        background-color: #1f24ff;
+        height: 22px;
+      }
+
+      .media-cell {
+        text-align: center;
+        vertical-align: middle;
+        padding: 4px;
+      }
+
+      .media-cell img {
+        display: block;
+        margin: 0 auto;
+        max-height: 260px;
+        width: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>HTML Assignment #3</h3>
+
+    <!-- Table 1: 3x3 Alignment Table -->
+    <table id="table1">
+      <tr>
+        <td class="left">left</td>
+        <td class="center">center</td>
+        <td class="right">right</td>
+      </tr>
+      <tr>
+        <td class="left">left</td>
+        <td class="center">center</td>
+        <td class="right">right</td>
+      </tr>
+      <tr>
+        <td class="left">left</td>
+        <td class="center">center</td>
+        <td class="right">right</td>
+      </tr>
+    </table>
+
+    <!-- Table 2: Colspan and Rowspan Grid -->
+    <table id="table2">
+      <!-- Row 1: Full-width top bar -->
+      <tr>
+        <td colspan="6"></td>
+      </tr>
+      <!-- Row 2: Left tall cell starts (rowspan=3), 4 middle sub-cells, right cell 1 -->
+      <tr>
+        <td rowspan="3" style="width: 16%"></td>
+        <td style="width: 17%"></td>
+        <td style="width: 17%"></td>
+        <td style="width: 17%"></td>
+        <td style="width: 17%">
